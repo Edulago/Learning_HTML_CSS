@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz para programadores</title>
+</head>
+<body>
+    <header>
+        <h1>Quiz interativo para programadores</h1>
+        <p>Teste seus conhecimentos em programação e veja qual pontuação você consegue fazer!</p>
+    </header>
+    <main>
+        <section>
+            <h2>Sobre esse Quiz</h2>
+            <p><strong>Este quiz foi </strong>desenvolvido para testar seus conhecimentos em programação, como <em>linguagens de programação</em>, conceitos básicos e mais.</p>
+        </section>
+        <section>
+            <h2>Pergunta 1: Qual linguagem de programação é usada para estruturar paginas web?</h2>
+            <form>
+                <input type="radio" value="Python" id = "p1a" name="pergunta1">
+                <label for="p1a">Python</label><br>
+                <input type="radio" value="HTML" id = "p1b" name="pergunta1">
+                <label for="p1b">HTML</label><br>
+                <input type="radio" value="JavaScript" id = "p1c" name="pergunta1">
+                <label for="p1c">JavaScript</label><br>
+                <input type="radio" value="Ruby" id = "p1d" name="pergunta1">
+                <label for="p1d">Ruby</label>
+            </form>
+        </section>
+        <section>
+            <h2>Pergunta 2: Na URL https://www.google.com o techo "google.com" é o _____</h2>
+            <form>
+                <input type="text" id="p2" name="pergunta2" placeholder="Sua resposta aqui">
+            </form>
+        </section>
+        <section>
+            <h2>Pergunta 3: Escreva um exemplo de senha forte</h2>
+            <form>
+                <input type="password" id="p3" name="pergunta3" placeholder="Sua senha aqui">
+            </form>
+        </section>
+        <section>
+            <h2>Pergunta 4: Em que ano HTML lancou sua primeira versão?</h2>
+            <form>
+                <input type="date" id="p4" name="pergunta4" placeholder="Sua resposta aqui">
+            </form>
+        </section>
+        <section>
+            <h2>Pergunta 5: quais dessas tecnologias são consideradas linguagens de programação?</h2>
+            <form>
+                <input type="checkbox" id="p5a" name="pergunta5" value="JavaScript">
+                <label for="p5a">JavaScript</label><br>
+                <input type="checkbox" id="p5b" name="pergunta5" value="HTML">
+                <label for="p5b">HTML</label><br>
+                <input type="checkbox" id="p5c" name="pergunta5" value="Python">
+                <label for="p5c">Python</label><br>
+                <input type="checkbox" id="p5d" name="pergunta5" value="CSS">
+                <label for="p5d">CSS</label>
+            </form>
+        </section>
+        <section>
+            <h2>Pergunta 7: Selecione o atributo do input que define o seu tipo:</h2>
+            <form>
+                <select name="pergunta7" id="p7">
+                    <option value="id">Id</option>
+                    <option value="type">Type</option>
+                    <option value="name">placeholder</option>
+                </select>
+            </form>
+        </section>
+        <section>
+            <h2>Tabela de pontuação</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Pontuação</th>
+                        <th>Comentário</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>0-2</td>
+                        <td>Não desiste, continue estudando!</td>
+                    </tr>
+                    <tr>
+                        <td>2-4</td>
+                        <td>continue!!</td> 
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>Verifique suas respostas</h2>
+            <details>
+            <ul>
+                <li>Pergunta 1: HTML</li>
+                <li>Pergunta 2: domínio</li>
+                <li>Pergunta 3: Exemplo de senha forte: "P@ssw0rd!23"</li>
+                <li>Pergunta 4: 1991</li>
+                <li>Pergunta 5: JavaScript e Python</li>
+                <li>Pergunta 7: type</li>
+            </ul>
+            </details>
+        </section>
+        <section>
+            <h2>Nos dê o seu feedback</h2>
+            <form>
+                <fieldset>
+                    <legend>Feedback</legend>
+                    <label for="name">Nome:</label><br>
+                    <input type="text" name="name" id="name">
+                    <br>
+                    <label for="email">Email:</label><br>
+                    <input type="text" name="email" id="email">
+                    <br>
+                    <label for="comentarios">Comentários:</label><br>
+                    <textarea name="comentarios" id="comentarios" rows="4"></textarea>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p class="paragrafoo-footer"> &copy;Quiz de programadores. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
